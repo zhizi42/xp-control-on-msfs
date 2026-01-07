@@ -1,0 +1,1 @@
+python -m nuitka --enable-plugin=pyside6 --include-package-data=vgamepad:*.dll --mode=onefile --windows-console-mode=attach --show-progress --include-data-files=ViGEmBusSetup_x64.msi=ViGEmBusSetup_x64.msi main.py
