@@ -129,7 +129,7 @@ class MainWidget(QWidget):
             title = win32gui.GetWindowText(hwnd)
             if not title:
                 return
-            if title.startswith("Microsoft Flight Simulator - "):
+            if title.startswith("Microsoft Flight Simulator - ") or title.startswith("Microsoft Flight Simulator 2024 - "):
                 game_windows_hwnd.append(hwnd)
         
         win32gui.EnumWindows(enum_hwnd, None)
